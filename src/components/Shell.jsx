@@ -32,6 +32,7 @@ export default function Shell({ children }) {
         <nav className="nav">
           {perfil.rol === 'super_admin' && <NavLink to="/admin">Crear cuentas</NavLink>}
           <NavLink to="/coordinador">Panel</NavLink>
+          <NavLink to="/subsectores">Subsectores</NavLink>
           <NavLink to="/mapa">Formulario</NavLink>
         </nav>
       )}

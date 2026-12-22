@@ -6,6 +6,7 @@ import Login from './pages/Login.jsx'
 import Mapa from './pages/Mapa.jsx'
 import Admin from './pages/Admin.jsx'
 import Coordinador from './pages/Coordinador.jsx'
+import Subsectores from './pages/Subsectores.jsx'
 import Shell from './components/Shell.jsx'
 
 function Protegida({ roles, children }) {
@@ -36,6 +37,7 @@ export default function App() {
       <Route path="/mapa" element={<Protegida><Mapa /></Protegida>} />
       <Route path="/admin" element={<Protegida roles={['super_admin']}><Admin /></Protegida>} />
       <Route path="/coordinador" element={<Protegida roles={['super_admin', 'coordinador']}><Coordinador /></Protegida>} />
+      <Route path="/subsectores" element={<Protegida roles={['super_admin', 'coordinador']}><Subsectores /></Protegida>} />
       <Route path="*" element={<Protegida><Inicio /></Protegida>} />
     </Routes>
   )
